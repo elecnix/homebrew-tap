@@ -1,8 +1,8 @@
 class Bellwether < Formula
   desc "Herdr tools that let one coding agent start and watch child agents"
   homepage "https://github.com/elecnix/bellwether"
-  url "https://registry.npmjs.org/@elecnix/bellwether/-/bellwether-0.1.34.tgz"
-  sha256 "6a90d87922de58d193155c17d3196212f99f8044722306076c25c0b4384b5efa"
+  url "https://registry.npmjs.org/@elecnix/bellwether/-/bellwether-0.1.35.tgz"
+  sha256 "df03021b05ae8ae2c4677d29d0c70ac68aeeda2ffacefa9d59369494d4020ea5"
   license "MIT"
 
   livecheck do
