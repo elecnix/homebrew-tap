@@ -1,8 +1,8 @@
 class YourAttention < Formula
   desc "One inbox for the questions all your coding agents ask you"
   homepage "https://github.com/elecnix/your-attention"
-  url "https://github.com/elecnix/your-attention/archive/refs/tags/v0.2.9.tar.gz"
-  sha256 "069ed7ca2ec588d385eb16c6b058c8ae5c72a59596b704017e2a873192e8b0f1"
+  url "https://github.com/elecnix/your-attention/archive/refs/tags/v0.2.10.tar.gz"
+  sha256 "077bb82a2a9de6f189454058e5f880dfcd58dc6ed9cdc2a76a15e2c2b35948a4"
   license "MIT"
 
   livecheck do
@@ -32,9 +32,9 @@ class YourAttention < Formula
     error_log_path var/"log/your-attention.log"
   end
 
-  # The command has no --version flag: with no argument it prints its own list.
   test do
     assert_match "one inbox for the questions", shell_output(bin/"your-attention")
+    assert_match "0.2.10", shell_output("#{bin}/your-attention --version")
     assert_path_exists libexec/"src/cli.ts"
   end
 end
