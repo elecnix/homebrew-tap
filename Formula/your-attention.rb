@@ -34,7 +34,7 @@ class YourAttention < Formula
 
   test do
     assert_match "one inbox for the questions", shell_output(bin/"your-attention")
-    assert_match "0.2.10", shell_output("#{bin}/your-attention --version")
+    assert_match version.to_s, shell_output("#{bin}/your-attention --version")
     assert_path_exists libexec/"src/cli.ts"
   end
 end
