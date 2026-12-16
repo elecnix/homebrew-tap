@@ -1,8 +1,8 @@
 class YourAttention < Formula
   desc "One inbox for the questions all your coding agents ask you"
   homepage "https://github.com/elecnix/your-attention"
-  url "https://github.com/elecnix/your-attention/archive/refs/tags/v0.2.10.tar.gz"
-  sha256 "077bb82a2a9de6f189454058e5f880dfcd58dc6ed9cdc2a76a15e2c2b35948a4"
+  url "https://github.com/elecnix/your-attention/archive/refs/tags/v0.2.11.tar.gz"
+  sha256 "f9d9c9355e51fed42db466be33bed104104a7ef03485029bac9c1277e6e70008"
   license "MIT"
 
   livecheck do
